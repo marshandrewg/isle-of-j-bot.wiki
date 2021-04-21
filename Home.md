@@ -85,3 +85,5 @@
 * Insert richards request
 * Insert richards request 2
 * Insert richards request 3
+* http://jservice.io/
+* https://opentdb.com/api_config.php
