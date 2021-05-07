@@ -15,4 +15,4 @@ Development
   * [Links to Python Libraries' Docs](https://github.com/marshandrewg/isle-of-j-bot/wiki/Helpful-Links-to-Dependencies-Documentation)
 
 [Etc](https://github.com/marshandrewg/isle-of-j-bot/wiki/Etcetera) 
-  * Features List (tbd Issues) https://github.com/marshandrewg/isle-of-j-bot/wiki/Feature-List-(tbd-Feature-Backlog-under-Issues)
+  * [Features List (tbd Issues)](https://github.com/marshandrewg/isle-of-j-bot/wiki/Feature-List-(tbd-Feature-Backlog-under-Issues))
